@@ -1,0 +1,8 @@
+{
+  "name": "Ramok",
+  "description": "Birthday",
+  "image": "ipfs://bafybeieq7wzzg5bci5afxifo7qpbglentp2tvza44bi4izpsgz6mlx3kmi",
+  "attributes": [
+    { "trait_type": "Happy", "value": "Birthday" }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "FTIPO1",
+  "description": "With Friends",
+  "image": "ipfs://bafybeicj3pjapgmjpriiycnihtopvkwvc6a6fyzr2rrz46aubbf4mcq4gm",
+  "attributes": [
+    { "trait_type": "Friends", "value": "Aibek and Kama" }
+  ]
+}

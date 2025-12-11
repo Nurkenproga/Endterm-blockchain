@@ -1,0 +1,8 @@
+{
+  "name": "ROMNUR",
+  "description": "ART with Romina",
+  "image": "ipfs://bafybeibvztwx77bslbs4wlmwaznzs5jsaiiysihvqrrkbeq4tg7jjoma4q",
+  "attributes": [
+    { "trait_type": "Artist", "value": "Romina" }
+  ]
+}

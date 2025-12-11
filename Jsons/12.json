@@ -1,0 +1,8 @@
+{
+  "name": "Wolter",
+  "description": "White",
+  "image": "ipfs://bafybeiebmdbcv4uvyehq7jsoob5zuuwdxo6qpfjf5yjvxdusljvtgz62ki",
+  "attributes": [
+    { "trait_type": "Color", "value": "White" }
+  ]
+}

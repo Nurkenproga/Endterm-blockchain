@@ -1,0 +1,40 @@
+/* NFTGallery.css */
+
+.container {
+  padding: 20px;
+}
+
+.connect-button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background-color: #f0f0f0;
+  margin-bottom: 20px;
+}
+
+.nft-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.nft-card {
+  border: 1px solid gray;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  width: 150px;
+}
+
+.nft-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.nft-owner {
+  font-size: 12px;
+  word-break: break-all;
+  margin-top: 8px;
+}

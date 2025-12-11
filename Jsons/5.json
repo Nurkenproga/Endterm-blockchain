@@ -1,0 +1,8 @@
+{
+  "name": "Gang",
+  "description": "Toida",
+  "image": "ipfs://bafkreic6tcblhaziheqid2hlhfhs6ieatd3cliop36234w462x3cdiqbo4",
+  "attributes": [
+    { "trait_type": "Gang", "value": "Bang" }
+  ]
+}

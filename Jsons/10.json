@@ -1,0 +1,8 @@
+{
+  "name": "MuchLove",
+  "description": "Zamandas",
+  "image": "ipfs://bafybeibp6b6npaf2hgn6zed6pqmusvx5xprzzercdkfjevbrglauqmsh3e",
+  "attributes": [
+    { "trait_type": "Much", "value": "Love" }
+  ]
+}
